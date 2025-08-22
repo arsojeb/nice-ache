@@ -14,6 +14,9 @@
         ul{
             color: blueviolet;
         }
+        #lol{
+            color: green;
+        }
     </style>
 </head>
 <body>
@@ -23,14 +26,32 @@
     </header>
     <main>
         <h1>WELCOME TO MY HEART</h1>
-        <ul type: box>
+        <ul>
             <li>ETU DAS</li>
             <li>NONE</li>
             <li>NONE</li>
+            <li>Done</li>
+        </ul>
+        <h1 class="lol">Food I Love</h1>
+        <ul class="dull">
+            <li class="null">Burger</li>
+            <li class="null">Pizza</li>
+            <li class="null">Biriyani</li>
+            <li class="null">Halim</li>
+            <li class="null">Nuggets</li>
+            <li class="null">Chicken</li>
+            <li class="null">Dal</li>
         </ul>
     </main>
     <script>
-        console.log('hey hello')
+        //console.log('hey hello')
+        const liCollection = document.getElementsByTagName('li');
+        console.log(liCollection);
+        for(const li of liCollection){
+            console.log(li.innerText)
+        }
+        const foodILike = document.getElementById("dull");
+        console.log(foodILike.innerText)
     </script>
     <script src="./js/js.js"></script>
 </body>
